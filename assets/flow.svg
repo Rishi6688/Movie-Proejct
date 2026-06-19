@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 200" width="980" height="200">
+  <!-- Background -->
+  <rect width="980" height="200" fill="#0f0012" rx="14"/>
+
+  <!-- Section label -->
+  <text x="490" y="34"
+        font-family="Arial, sans-serif"
+        font-size="12"
+        font-weight="bold"
+        fill="#666666"
+        text-anchor="middle"
+        letter-spacing="4">BOOKING JOURNEY</text>
+
+  <!-- ── Step 1 : Homepage ── -->
+  <rect x="30" y="55" width="192" height="110" fill="#e23744" rx="10"/>
+  <!-- icon: film clapperboard -->
+  <rect x="52" y="74" width="28" height="22" fill="none" stroke="white" stroke-width="1.8" rx="2"/>
+  <line x1="52" y1="80" x2="80" y2="80" stroke="white" stroke-width="1.5"/>
+  <line x1="58" y1="74" x2="55" y2="80" stroke="white" stroke-width="1.5"/>
+  <line x1="67" y1="74" x2="64" y2="80" stroke="white" stroke-width="1.5"/>
+  <line x1="76" y1="74" x2="73" y2="80" stroke="white" stroke-width="1.5"/>
+  <text x="126" y="93"  font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="white" text-anchor="middle">Homepage</text>
+  <text x="126" y="112" font-family="Arial, sans-serif" font-size="11" fill="#ffe0e3" text-anchor="middle">Browse movies</text>
+  <text x="126" y="128" font-family="Arial, sans-serif" font-size="11" fill="#ffe0e3" text-anchor="middle">&amp; IPL events</text>
+  <!-- step badge -->
+  <circle cx="30" cy="55" r="14" fill="#1b0b1d" stroke="#e23744" stroke-width="2"/>
+  <text x="30" y="60" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">1</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="222" y1="110" x2="264" y2="110" stroke="#e23744" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <polygon points="264,104 278,110 264,116" fill="#e23744"/>
+
+  <!-- ── Step 2 : Movie Detail ── -->
+  <rect x="278" y="55" width="192" height="110" fill="#c62835" rx="10"/>
+  <!-- icon: play circle -->
+  <circle cx="312" cy="110" r="18" fill="none" stroke="white" stroke-width="1.8"/>
+  <polygon points="306,102 326,110 306,118" fill="white"/>
+  <text x="374" y="93"  font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="white" text-anchor="middle">Movie Detail</text>
+  <text x="374" y="112" font-family="Arial, sans-serif" font-size="11" fill="#ffe0e3" text-anchor="middle">Watch trailer &amp;</text>
+  <text x="374" y="128" font-family="Arial, sans-serif" font-size="11" fill="#ffe0e3" text-anchor="middle">read reviews</text>
+  <circle cx="278" cy="55" r="14" fill="#1b0b1d" stroke="#c62835" stroke-width="2"/>
+  <text x="278" y="60" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">2</text>
+
+  <!-- Arrow 2→3 -->
+  <line x1="470" y1="110" x2="512" y2="110" stroke="#e23744" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <polygon points="512,104 526,110 512,116" fill="#e23744"/>
+
+  <!-- ── Step 3 : Seat Selection ── -->
+  <rect x="526" y="55" width="192" height="110" fill="#b4202c" rx="10"/>
+  <!-- icon: seat grid 3x3 -->
+  <rect x="547" y="84" width="9" height="9" fill="#28a745" rx="2"/>
+  <rect x="560" y="84" width="9" height="9" fill="#007bff" rx="2"/>
+  <rect x="573" y="84" width="9" height="9" fill="#28a745" rx="2"/>
+  <rect x="547" y="97" width="9" height="9" fill="#cccccc" rx="2"/>
+  <rect x="560" y="97" width="9" height="9" fill="#28a745" rx="2"/>
+  <rect x="573" y="97" width="9" height="9" fill="#007bff" rx="2"/>
+  <rect x="547" y="110" width="9" height="9" fill="#28a745" rx="2"/>
+  <rect x="560" y="110" width="9" height="9" fill="#cccccc" rx="2"/>
+  <rect x="573" y="110" width="9" height="9" fill="#28a745" rx="2"/>
+  <text x="650" y="93"  font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="white" text-anchor="middle">Seat Selection</text>
+  <text x="650" y="112" font-family="Arial, sans-serif" font-size="11" fill="#ffe0e3" text-anchor="middle">Pick seats on</text>
+  <text x="650" y="128" font-family="Arial, sans-serif" font-size="11" fill="#ffe0e3" text-anchor="middle">100-seat grid</text>
+  <circle cx="526" cy="55" r="14" fill="#1b0b1d" stroke="#b4202c" stroke-width="2"/>
+  <text x="526" y="60" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">3</text>
+
+  <!-- Arrow 3→4 -->
+  <line x1="718" y1="110" x2="760" y2="110" stroke="#e23744" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <polygon points="760,104 774,110 760,116" fill="#e23744"/>
+
+  <!-- ── Step 4 : Payment ── -->
+  <rect x="774" y="55" width="176" height="110" fill="#8b1520" rx="10"/>
+  <!-- icon: credit card -->
+  <rect x="794" y="90" width="36" height="26" fill="none" stroke="white" stroke-width="1.8" rx="3"/>
+  <line x1="794" y1="100" x2="830" y2="100" stroke="white" stroke-width="2"/>
+  <rect x="797" y="106" width="10" height="6" fill="white" rx="1"/>
+  <text x="862" y="93"  font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="white" text-anchor="middle">Payment</text>
+  <text x="862" y="112" font-family="Arial, sans-serif" font-size="11" fill="#ffe0e3" text-anchor="middle">Secure checkout</text>
+  <text x="862" y="128" font-family="Arial, sans-serif" font-size="11" fill="#ffe0e3" text-anchor="middle">+ promo codes</text>
+  <circle cx="774" cy="55" r="14" fill="#1b0b1d" stroke="#8b1520" stroke-width="2"/>
+  <text x="774" y="60" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white" text-anchor="middle">4</text>
+
+  <!-- Footer label -->
+  <text x="490" y="185"
+        font-family="Arial, sans-serif"
+        font-size="11"
+        fill="#444444"
+        text-anchor="middle">Complete end-to-end booking flow — no backend, no dependencies</text>
+</svg>
