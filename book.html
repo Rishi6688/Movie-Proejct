@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Seat Booking – ALLIENMOVIES</title>
+  <link rel="stylesheet" href="style.css">
+   <style>  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #2a0933;
+    color: white;
+  }</style>
+  <link rel="icon" href="Logo.png" type="image/png">
+</head>
+<body>
+  <div class="container">
+    <h2 style="color: black;">The Princess and the Frog 4K laser</h2>
+    <div class="screen">SCREEN THIS WAY</div>
+
+    <div class="seat-layout" id="seatGrid"></div>
+
+    <div class="legend">
+      <span class="seat available"></span> Available
+      <span class="seat selected"></span> Selected
+      <span class="seat booked"></span> Booked
+    </div>
+
+    <div class="actions">
+      <input type="text" id="userName" placeholder="Enter your name" />
+      <a style="text-decoration: none; color: white;" href="pamentgateway.html"><button onclick="bookSeats()">Proceed</button></a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

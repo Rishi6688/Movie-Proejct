@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    text-align: center;
+  }
+  
+  h1 {
+    margin-top: 0;
+    color: #222;
+  }
+  
+  .screen {
+    background-color: #eee;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #555;
+  }
+  
+  .seat-layout {
+    display: grid;
+    grid-template-columns: repeat(10, 30px);
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  .seat {
+    width: 30px;
+    height: 30px;
+    border: 2px solid #28a745;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+  
+  .seat:hover:not(.booked):not(.selected) {
+    background-color: #e6ffe6;
+  }
+  
+  .seat.selected {
+    background-color: #007bff;
+    border-color: #007bff;
+  }
+  
+  .seat.booked {
+    background-color: #ccc;
+    border-color: #aaa;
+    cursor: not-allowed;
+  }
+  
+  .legend {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  .legend .seat {
+    pointer-events: none;
+  }
+  
+  .actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  input {
+    padding: 10px;
+    width: 80%;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+  }
+  .seat-layout {
+    display: grid;
+    grid-template-columns: repeat(10, 36px);
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  .seat {
+    width: 36px;
+    height: 36px;
+    border: 2px solid #28a745;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+    
